@@ -1,5 +1,7 @@
 # Sistema de Gerenciamento de Voos Aéreos
 
+> 🎓 **Projeto acadêmico — PUCRS**
+
 Este projeto é um sistema de gerenciamento de voos aéreos que permite modelar e gerenciar pilotos, aeronaves, aerovias e planos de voo. O sistema inclui validações de contratos e testes para garantir a integridade dos dados e o correto funcionamento das operações.
 
 ## Tecnologias Utilizadas
@@ -19,18 +21,18 @@ Este projeto é um sistema de gerenciamento de voos aéreos que permite modelar 
 
 1. Clone o repositório:
 ```bash
-git clone https://github.com/FelipeZag0/planoDeVoo.git
-cd planoDeVoo
+git clone https://github.com/FelipeZag0/plano-de-voo.git
+cd plano-de-voo
 ```
 
 2. Instale as dependências:
 ```bash
-npm install bycontract mocha chai
+npm install
 ```
 
 3. Execute os testes:
 ```bash
-npx mocha tests
+npm test
 ```
 
 ## Como Usar o Projeto
